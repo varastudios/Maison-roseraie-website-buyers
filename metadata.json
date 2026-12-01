@@ -1,0 +1,6 @@
+{
+  "name": "Maison Roseraie",
+  "description": "Interactive 3D footwear atelier showcasing handcrafted Mary Jane clogs, velvet mules, and ballet flats in olive sage, blush pink, and champagne gold.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

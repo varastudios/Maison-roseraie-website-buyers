@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-ivory: #FAF6EC;
+  --color-ivory-soft: #FFFDF8;
+  --color-sage-wash: #EEF1DF;
+  --color-sage: #9FA85D;
+  --color-sage-deep: #6C7537;
+  --color-olive-ink: #2C3316;
+  --color-olive-muted: #5A623B;
+  --color-blush: #F7CFD8;
+  --color-blush-soft: #FBECEF;
+  --color-rose: #EB88A1;
+  --color-rose-deep: #AC3B59;
+  --color-gold-glitter: #F2C94C;
+  --color-gold-bright: #FFE787;
+  --color-gold-deep: #B58516;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF6EC;
+    color: #2C3316;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    background-color: #FAF6EC;
+    color: #2C3316;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle gold glitter shimmer on interactive couture accents */
+@keyframes glitter-sheen {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.gold-shimmer-line {
+  background: linear-gradient(
+    90deg,
+    rgba(210, 163, 44, 0.25) 0%,
+    rgba(255, 231, 135, 0.95) 50%,
+    rgba(210, 163, 44, 0.25) 100%
+  );
+  background-size: 200% 100%;
+  animation: glitter-sheen 5s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gold-shimmer-line {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
